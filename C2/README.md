@@ -146,3 +146,22 @@ Except
 Raise generate the error 
 
 Tipes exist 
+
+
+
+try 
+expect
+raise
+tieps
+customs
+as 
+print
+__main 
+etc
+
+
+
+do the readme
+answer the tools 
+do also the 1 
+and keep going 
