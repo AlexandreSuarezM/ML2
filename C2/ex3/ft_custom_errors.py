@@ -6,7 +6,7 @@
 #    By: asuarez <asuarez@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/02 19:44:04 by asuarez           #+#    #+#              #
-#    Updated: 2026/12/02 20:11:22 by asuarez          ###   ########.fr        #
+#    Updated: 2026/12/03 12:54:04 by asuarez          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -32,7 +32,7 @@ class GardenError(Exception):
 		else:
 			super().__init__("GardenError")
 class PlantError(GardenError):
-	passs
+	pass
 class WaterError(GardenError):
 	pass
 
